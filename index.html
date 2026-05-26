@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WI2TN Content Factory | AI-Driven Production</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .blob {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: rgba(59, 130, 246, 0.2);
+            filter: blur(60px);
+            border-radius: 50%;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="text-2xl font-extrabold tracking-tighter text-blue-600">WI2TN <span class="text-slate-900">CORP</span></div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-blue-600 transition">Home</a>
+                <a href="#about" class="hover:text-blue-600 transition">Solutions</a>
+                <a href="#tech" class="hover:text-blue-600 transition">Technology</a>
+            </div>
+            <button class="bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition">Contact Us</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 px-6 min-h-screen flex items-center">
+        <div class="blob top-20 left-10"></div>
+        <div class="blob bottom-20 right-10 bg-pink-200"></div>
+        
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="hero-content">
+                <span class="inline-block py-1 px-3 rounded-full bg-blue-100 text-blue-700 text-sm font-bold mb-6">AI PRODUCTION 2026</span>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+                    Automate Your <br> <span class="gradient-text">TikTok Empire</span>
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 max-w-lg">
+                    WI2TN Content Factory leverages multi-agent AI systems to research, script, and produce viral content 24/7. Your 10x growth starts here.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="bg-slate-900 text-white px-8 py-4 rounded-xl font-bold hover:shadow-lg transition transform hover:-translate-y-1">Get Started Free</button>
+                    <button class="border border-slate-300 px-8 py-4 rounded-xl font-bold hover:bg-slate-100 transition">View Demo</button>
+                </div>
+            </div>
+            <div class="relative hero-image opacity-0">
+                <div class="bg-white p-4 rounded-3xl shadow-2xl border border-slate-200 rotate-3 transform transition hover:rotate-0 duration-500">
+                    <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&q=80&w=800" alt="TikTok Dashboard" class="rounded-2xl">
+                    <div class="absolute -bottom-6 -left-6 bg-blue-600 text-white p-6 rounded-2xl shadow-xl floating-card">
+                        <div class="text-3xl font-bold">10x</div>
+                        <div class="text-sm opacity-80">Faster Production</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Production Workflow</h2>
+                <p class="text-slate-500">Our AI agents work in sync to deliver high-quality results.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:border-blue-300 transition group feature-card">
+                    <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white mb-6 group-hover:scale-110 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Strategic Planning</h3>
+                    <p class="text-slate-600 italic">"Susan (CEO)"</p>
+                    <p class="text-slate-500 mt-2 text-sm leading-relaxed">Analyzes market trends and structures the perfect viral hook for your niche.</p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:border-purple-300 transition group feature-card">
+                    <div class="w-12 h-12 bg-purple-600 rounded-xl flex items-center justify-center text-white mb-6 group-hover:scale-110 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Creative Writing</h3>
+                    <p class="text-slate-600 italic">"Viral Writer"</p>
+                    <p class="text-slate-500 mt-2 text-sm leading-relaxed">Transforms strategy into high-retention scripts with timestamps and visual guides.</p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:border-pink-300 transition group feature-card">
+                    <div class="w-12 h-12 bg-pink-600 rounded-xl flex items-center justify-center text-white mb-6 group-hover:scale-110 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Visual Direction</h3>
+                    <p class="text-slate-600 italic">"Art Director"</p>
+                    <p class="text-slate-500 mt-2 text-sm leading-relaxed">Generates detailed prompts for Midjourney/CapCut to visualize your story.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6">
+        <div class="max-w-5xl mx-auto bg-slate-900 rounded-[3rem] p-12 text-center text-white relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-blue-500/20 blur-3xl rounded-full -mr-20 -mt-20"></div>
+            <h2 class="text-4xl font-extrabold mb-6 relative">Ready to go viral?</h2>
+            <p class="text-slate-400 mb-10 text-lg relative">Join Wachirodol Thongnate and WI2TN Corp in the AI content revolution.</p>
+            <button class="bg-blue-600 text-white px-10 py-4 rounded-2xl font-bold hover:bg-blue-500 transition relative">Start Deployment</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 text-center text-slate-500 text-sm">
+            <p>&copy; 2026 WI2TN Content Factory. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // GSAP Animations
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Hero Animation
+        gsap.from(".hero-content", {
+            duration: 1.2,
+            y: 50,
+            opacity: 0,
+            ease: "power4.out"
+        });
+
+        gsap.to(".hero-image", {
+            duration: 1.5,
+            opacity: 1,
+            x: 0,
+            delay: 0.5,
+            ease: "power3.out"
+        });
+
+        gsap.to(".floating-card", {
+            y: 20,
+            duration: 2,
+            repeat: -1,
+            yoyo: true,
+            ease: "sine.inOut"
+        });
+
+        // Scroll Animations
+        gsap.from(".feature-card", {
+            scrollTrigger: {
+                trigger: "#about",
+                start: "top 80%",
+            },
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            stagger: 0.2,
+            ease: "power2.out"
+        });
+    </script>
+</body>
+</html>
